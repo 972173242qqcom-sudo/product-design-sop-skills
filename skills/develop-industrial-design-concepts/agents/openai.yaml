@@ -1,0 +1,4 @@
+interface:
+  display_name: "Industrial Design Concept Directions"
+  short_description: "Turn research conclusions into distinct, testable industrial-design directions."
+  default_prompt: "Use $develop-industrial-design-concepts to turn this brief and research conclusion into distinct concept directions, controlled visual briefs, and a review plan."
