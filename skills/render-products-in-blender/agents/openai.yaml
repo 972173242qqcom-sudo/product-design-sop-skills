@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 产品渲染"
+  short_description: "从产品模型匹配参考图的材质与光影，制作可编辑场景、机位变体和操作录屏"
+  default_prompt: "用 $render-products-in-blender 按参考图渲染这个产品，交付成图和可编辑场景。"

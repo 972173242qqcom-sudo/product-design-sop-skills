@@ -11,6 +11,8 @@
 | 概念设计 | [工业设计概念](skills/develop-industrial-design-concepts/SKILL.md) | 概念方向和评审依据 |
 | 草图设计 | [工业设计草图](skills/generate-industrial-design-sketches/SKILL.md) | 草图简报、候选和评审矩阵 |
 | 建模与渲染 | [Rhino 产品外观建模](skills/model-products-in-rhino/SKILL.md) | 校准六视图、可编辑 .3dm、按需做材质预览和 KeyShot 渲染 |
+| 产品渲染 | [Blender 产品渲染](skills/render-products-in-blender) · [下载 ZIP](https://raw.githubusercontent.com/972173242qqcom-sudo/product-design-sop-skills/main/downloads/render-products-in-blender.zip) | 分件材质、棚拍布光、可编辑 .blend 和 PNG |
+| 产品渲染 | [KeyShot 产品渲染](skills/render-products-in-keyshot) · [下载 ZIP](https://raw.githubusercontent.com/972173242qqcom-sudo/product-design-sop-skills/main/downloads/render-products-in-keyshot.zip) | 材质与环境布光、可编辑 BIP、按需出图和录屏 |
 
 ## 安装和使用
 

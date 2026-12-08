@@ -1,0 +1,4 @@
+interface:
+  display_name: "KeyShot 产品材质与光影"
+  short_description: "按参考完成产品材质、环境布光、相机与出图，并按需录屏验证交付"
+  default_prompt: "使用 $render-products-in-keyshot，根据提供的模型和参考图完成材质与光影，按当前要求保存工程、录屏或输出渲染。"
