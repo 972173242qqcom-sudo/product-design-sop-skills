@@ -13,6 +13,7 @@
 | 建模与渲染 | [Rhino 产品外观建模](skills/model-products-in-rhino/SKILL.md) | 校准六视图、可编辑 .3dm、按需做材质预览和 KeyShot 渲染 |
 | 产品渲染 | [Blender 产品渲染](skills/render-products-in-blender) · [下载 ZIP](https://raw.githubusercontent.com/972173242qqcom-sudo/product-design-sop-skills/main/downloads/render-products-in-blender.zip) | 分件材质、棚拍布光、可编辑 .blend 和 PNG |
 | 产品渲染 | [KeyShot 产品渲染](skills/render-products-in-keyshot) · [下载 ZIP](https://raw.githubusercontent.com/972173242qqcom-sudo/product-design-sop-skills/main/downloads/render-products-in-keyshot.zip) | 材质与环境布光、可编辑 BIP、按需出图和录屏 |
+| UI 资源交付 | [Figma 产品 UI 切图](skills/figma-product-ui-export) · [下载 ZIP](https://raw.githubusercontent.com/972173242qqcom-sudo/product-design-sop-skills/main/downloads/figma-product-ui-export.zip) | 参考原有产品占比与留白、Figma 画板、3× 透明 PNG |
 
 ## 安装和使用
 
